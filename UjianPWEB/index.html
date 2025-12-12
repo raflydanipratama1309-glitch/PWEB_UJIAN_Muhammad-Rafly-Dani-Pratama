@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator BMI Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kalkulator BMI</h1>
+        <form id="bmiForm">
+            <input type="hidden" id="editId"> 
+            
+            <label for="weight">Berat (kg):</label>
+            <input type="number" id="weight" required>
+
+            <label for="height">Tinggi (cm):</label>
+            <input type="number" id="height" required>
+
+            <button type="submit" id="submitButton">Hitung BMI</button> 
+        </form>
+
+        <div id="result"></div>
+
+        <hr>
+        <h2>Riwayat Data (CRUD)</h2>
+        <ul id="historyList">
+            </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
